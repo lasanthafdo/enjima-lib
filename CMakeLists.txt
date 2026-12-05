@@ -123,6 +123,10 @@ set(HEADER_FILES
         enjima/api/SinkFunction.h
         enjima/api/data_types/LinearRoadEvent.h
         enjima/api/data_types/YSBAdEvent.h
+        enjima/api/data_types/NEXMarkBidEvent.h
+        enjima/api/data_types/NEXMarkAuctionEvent.h
+        enjima/api/data_types/NEXMarkPersonEvent.h
+        enjima/api/data_types/NEXMarkInterimEventTypes.h
         enjima/api/MapFunction.h
         enjima/api/AggregateFunction.h
         enjima/api/KeyedAggregateFunction.h
